@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="GetirE2E" parallel="false">
+
+    <listeners>
+        <listener class-name="testComponents.ScreenshotListener"/>
+    </listeners>
+
+    <test name="ChromeTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="headless" value="false"/>
+        <classes>
+            <class name="tests.FitFormGranolaPriceTest"/>
+        </classes>
+    </test>
+
+    <test name="FirefoxTests">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="headless" value="false"/>
+        <classes>
+            <class name="tests.FitFormGranolaPriceTest"/>
+        </classes>
+    </test>
+
+</suite>
